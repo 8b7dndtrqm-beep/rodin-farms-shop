@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rodin Farms | Fresh Produce in Modesto</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background:#f8f7f3;
+  color:#333;
+}
+
+/* NAVBAR */
+header {
+  position:fixed;
+  width:100%;
+  top:0;
+  background:white;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+  z-index:1000;
+}
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+}
+nav h1 {
+  color:#2e5d34;
+}
+nav a {
+  margin-left:20px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+
+/* HERO */
+.hero {
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1500595046743-ddf4d3d753fd') center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+.hero h1 {
+  font-size:3rem;
+}
+.hero p {
+  margin:20px 0;
+}
+.btn {
+  background:#2e5d34;
+  color:white;
+  padding:12px 25px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* SECTIONS */
+.section {
+  padding:80px 40px;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* PRODUCTS */
+.products {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.card {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  transition:0.3s;
+}
+.card:hover {
+  transform:translateY(-5px);
+}
+
+/* GALLERY */
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+}
+.gallery img {
+  width:100%;
+  border-radius:10px;
+}
+
+/* FOOTER */
+footer {
+  background:#2e5d34;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h1>Rodin Farms</h1>
+    <div>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Fresh From Our Farm to Your Table</h1>
+    <p>Family-owned farm in Modesto, California</p>
+    <button class="btn">Visit Us Today</button>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>
+    Rodin Farms is a family-owned farm with generations of experience growing fresh,
+    high-quality produce. Located in Modesto, California, we are known for our
+    delicious fruits, flavored almonds, and seasonal farm experiences.
+  </p>
+</section>
+
+<section id="products" class="section">
+  <h2>Our Products</h2>
+  <div class="products">
+    <div class="card">🍑 Peaches & Nectarines</div>
+    <div class="card">🍇 Grapes & Plums</div>
+    <div class="card">🌰 Flavored Almonds</div>
+    <div class="card">🍉 Melons</div>
+    <div class="card">🥕 Fresh Vegetables</div>
+    <div class="card">🎃 Seasonal Items</div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <h2>Farm Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1500595046743-ddf4d3d753fd">
+    <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399">
+    <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf">
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p><strong>📍 Address:</strong> 5000 Oakdale Rd, Modesto, CA</p>
+  <p><strong>📞 Phone:</strong> (209) 551-6701</p>
+
+  <iframe 
+    src="https://maps.google.com/maps?q=Rodin%20Farms%20Modesto&t=&z=13&output=embed"
+    style="width:100%; height:300px; border-radius:10px;">
+  </iframe>
+</section>
+
+<footer>
+  <p>© 2026 Rodin Farms | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
